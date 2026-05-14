@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+*.pyc
+*.log
+smoke.bin
+small_test.bin
+test_4gb.bin
+received*.bin
+*.part
