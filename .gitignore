@@ -9,3 +9,4 @@ small_test.bin
 test_4gb.bin
 received*.bin
 *.part
+.commit_msg.txt
